@@ -1,5 +1,5 @@
 ## 개발 과정
-
+> Commits : https://github.com/beomgun/nonogram/commits/master
 ### 11월 27일
 * 게임을 만들기 위한 관련함수 코딩 연습 
 > * JFrame, JPanel 구성
@@ -33,7 +33,7 @@
 > * 해당 게임의 답지와 입력값 비교후 끝남을 알수 있게 함.
 > * 답지에 따른 세로축, 가로축 숫자 표시하게 함
 > * 마우스 우클릭 기능(바로 X 나오게함) 추가하고 Clicked 에서 Pressed 로 바꿈 
-> * 화면전환시 Fade 구현 시도
+> * 화면전환시 Fade 구현 시도 - 각종 오류로 포기
 ***
 ### 12월 5일
 * Game 업데이트
