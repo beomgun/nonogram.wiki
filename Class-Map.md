@@ -2,7 +2,7 @@
 
 ## 구성
 * Manager
- > * Manager.java  (Main)    - default setting
+ > * Manager.java  (Main)    - default value setting
  > * Manager_gameBoard.java  - gameboard random setting
  > * Manager_ranking         - ranking update
 * JFrame 
